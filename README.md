@@ -72,7 +72,7 @@ async for event in intents():            # inside an async function
 
 ## House rules for code
 
-The founder's rule, verbatim: *"clean, heavily commented, production-grade, and include thorough error handling and data boundary checks."* In practice (architecture §3):
+*"clean, heavily commented, production-grade, and include thorough error handling and data boundary checks."* In practice (architecture §3):
 
 1. **Train–serve parity:** one causal preprocessing implementation for training and live data.
 2. **Person-level isolation:** splits by person; locked test people never touch training or tuning.
