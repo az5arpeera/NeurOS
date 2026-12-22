@@ -2,8 +2,6 @@
 
 **NeurOS (neural operating system)** is a hardware-agnostic software layer that lets any EEG headset and any application decode user intent **without a calibration session for new users**.
 
-**Deadline:** YC Winter 2027 application, **1 Nov 2026**.
-
 | Where | What |
 |---|---|
 | [`knowledge-base/`](knowledge-base/README.md) | Start here: research, datasets, decisions, the [MVP architecture](knowledge-base/architecture/mvp-architecture.md) (the coding guideline) and the [plan](knowledge-base/plan/road-to-nov-1.md) |
