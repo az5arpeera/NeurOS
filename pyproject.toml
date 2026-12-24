@@ -1,5 +1,5 @@
 # NeurOS: zero-calibration intent layer for EEG brain-computer interfaces.
-# Architecture and coding guidelines: knowledge-base/architecture/mvp-architecture.md
+# Design notes (architecture sections, D-0xx decisions) are kept outside this repo.
 
 [project]
 name = "neuros"

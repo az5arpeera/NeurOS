@@ -1,7 +1,7 @@
 """Provenance stamps for results and manifests (architecture §3, principle 5).
 
-Every result row records the git SHA, config hash, data hash and seed, so every number in the YC
-application can be regenerated and traced. This module produces those stamps; it never raises
+Every result row records the git SHA, config hash, data hash and seed, so every reported
+number can be regenerated and traced. This module produces those stamps; it never raises
 because of a missing git checkout (results computed from an installed package say so instead).
 """
 
